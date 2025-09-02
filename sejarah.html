@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah & Aturan Tenis Meja</title>
+    <style>
+        /* Reset CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Variabel CSS */
+        :root {
+            --primary-color: #1d3557;
+            --secondary-color: #f1faee;
+            --accent-color: #a8dadc;
+            --dark-color: #1d3557;
+            --light-color: #f1faee;
+            --font-heading: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        /* Body Styles */
+        body {
+            background-color: var(--secondary-color);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-family: var(--font-heading);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--dark-color);
+            padding: 0.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+        }
+
+        nav li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+        }
+
+        /* Main Content - Using Flexbox */
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 1rem;
+            gap: 1rem;
+            flex: 1;
+        }
+
+        .main-content {
+            flex: 3;
+            min-width: 300px;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .side-content {
+            flex: 1;
+            min-width: 250px;
+            background-color: var(--accent-color);
+            padding: 1rem;
+            border-radius: 5px;
+        }
+
+        .main-content h2 {
+            color: var(--dark-color);
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .main-content p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .main-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: auto;
+        }
+
+        /* List Styles */
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .flex-container {
+                flex-direction: column;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sejarah & Aturan Tenis Meja</h1>
+        <p>Mengenal lebih dalam tentang olahraga tenis meja</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="sejarah.html">Sejarah & Aturan</a></li>
+            <li><a href="pemain.html">Pemain Legendaris</a></li>
+        </ul>
+    </nav>
+    
+    <div class="flex-container">
+        <main class="main-content">
+            <h2>Sejarah Tenis Meja</h2>
+            <img src="tenis.jpeg" alt="Sejarah tenis meja">
+            <p>Tenis meja berasal dari Inggris pada abad ke-19 sebagai versi miniatur dari tenis. Awalnya dimainkan oleh orang kelas atas sebagai permainan indoor setelah makan malam. Permainan ini awalnya disebut "ping pong", sebuah nama merek dagang yang diciptakan oleh J. Jaques & Son Ltd di Inggris.</p>
+            
+            <p>Pada tahun 1901, turnamen pertama diselenggarakan dan buku aturan pertama diterbitkan di Inggris. Asosiasi Tenis Meja didirikan di Inggris pada tahun 1921, disusul oleh Federasi Tenis Meja Internasional (ITTF) pada tahun 1926.</p>
+            
+            <h2>Aturan Dasar Tenis Meja</h2>
+            <p>Berikut adalah beberapa aturan dasar dalam tenis meja:</p>
+            
+            <h3>Servis</h3>
+            <ol>
+                <li>Bola harus dilempar ke atas setinggi minimal 16 cm</li>
+                <li>Bola harus dipukul saat turun</li>
+                <li>Bola harus memantul sekali di sisi server kemudian melewati net dan memantul di sisi penerima</li>
+                <li>Servis berganti setiap 2 poin</li>
+            </ol>
+            
+            <h3>Poin</h3>
+            <ol>
+                <li>Pemain mendapat poin jika lawan gagal mengembalikan bola dengan benar</li>
+                <li>Pemain mendapat poin jika servis lawan tidak sesuai aturan</li>
+                <li>Pemain mendapat poin jika lawan menyentuh meja dengan tangan bebas atau menggerakkan meja</li>
+            </ol>
+            
+            <h3>Sistem Pertandingan</h3>
+            <p>Pertandingan biasanya dimainkan best of 5 atau best of 7 games. Setiap game dimainkan sampai 11 poin, dan pemain harus menang dengan selisih 2 poin jika skor mencapai 10-10.</p>
+            
+            
+            
+            <p>Kembali ke <a href="index.html">halaman beranda</a> atau lihat <a href="pemain.html">pemain legendaris tenis meja</a></p>
+        </main>
+        
+        <aside class="side-content">
+            <h3>Perkembangan Tenis Meja</h3>
+            <ul>
+                <li>1880-an: Permainan mulai populer di Inggris</li>
+                <li>1901: Turnamen pertama diselenggarakan</li>
+                <li>1926: ITTF didirikan</li>
+                <li>1988: Menjadi cabang Olimpiade</li>
+                <li>2000: Bola berukuran 40mm diperkenalkan</li>
+            </ul>
+            
+            <h3>Negara Dominan</h3>
+            <ul>
+                <li>Tiongkok</li>
+                <li>Jepang</li>
+                <li>Korea Selatan</li>
+                <li>Jerman</li>
+                <li>Swedia</li>
+            </ul>
+        </aside>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Website Tenis Meja.</p>
+    </footer>
+</body>
+</html>

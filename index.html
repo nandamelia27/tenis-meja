@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Tenis Meja</title>
+    <style>
+        /* Reset CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Variabel CSS (mirip SASS) */
+        :root {
+            --primary-color:  #1d3557;
+            --secondary-color: #f1faee;
+            --accent-color: #a8dadc;
+            --dark-color: #1d3557;
+            --light-color: #f1faee;
+            --font-heading: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        /* Body Styles */
+        body {
+            background-color: var(--secondary-color);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-family: var(--font-heading);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--dark-color);
+            padding: 0.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+        }
+
+        nav li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+        }
+
+        /* Main Content - Using CSS Grid */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 3fr 1fr;
+            grid-template-areas: 
+                "sidebar1 article sidebar2";
+            gap: 1rem;
+            padding: 1rem;
+            flex: 1;
+        }
+
+        .sidebar {
+            background-color: var(--accent-color);
+            padding: 1rem;
+            border-radius: 5px;
+        }
+
+        #sidebar1 {
+            grid-area: sidebar1;
+        }
+
+        #sidebar2 {
+            grid-area: sidebar2;
+        }
+
+        article {
+            grid-area: article;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        article h2 {
+            color: var(--dark-color);
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        article p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        article img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            margin: 1rem 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: auto;
+        }
+
+        /* List Styles */
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                grid-template-areas: 
+                    "sidebar1"
+                    "article"
+                    "sidebar2";
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Dunia Tenis Meja</h1>
+        <p>Olahraga seru yang menyenangkan untuk semua usia</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="sejarah.html">Sejarah & Aturan</a></li>
+            <li><a href="pemain.html">Pemain Legendaris</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <aside class="sidebar" id="sidebar1">
+            <h3>Fakta Menarik</h3>
+            <ul>
+                <li>Tenis meja dikenal sebagai ping pong</li>
+                <li>Bola tenis meja dapat memutar hingga 150 rpm</li>
+                <li>Permainan ini menjadi olahraga Olimpiade sejak 1988</li>
+            </ul>
+        </aside>
+        
+        <article>
+            <h2>Apa Itu Tenis Meja?</h2>
+            <img src="tenis.jpeg" alt="Pemain tenis meja sedang bertanding">
+            <p>Tenis meja adalah olahraga yang dimainkan oleh dua atau четыре pemain yang memukul bola ringan bolak-balik di atas meja menggunakan raket kecil. Permainan berlangsung di atas meja yang dibagi dengan net.</p>
+            
+            <p>Olahraga ini terkenal karena kecepatannya dan membutuhkan refleks yang cepat. Dibandingkan dengan kebanyakan olahraga raket lainnya, tenis meja memiliki tempo permainan yang lebih cepat.</p>
+            
+            <h3>Manfaat Bermain Tenis Meja</h3>
+            <ol>
+                <li>Meningkatkan koordinasi mata dan tangan</li>
+                <li>Melatih refleks dan kewaspadaan</li>
+                <li>Membangun kekuatan otot tanpa dampak tinggi</li>
+                <li>Membakar kalori dan meningkatkan kebugaran</li>
+                <li>Meningkatkan konsentrasi dan fokus</li>
+            </ol>
+            
+         
+            
+            <p>Ingin tahu lebih lanjut? <a href="sejarah.html">Pelajari sejarah dan aturan mainnya</a> atau <a href="pemain.html">lihat pemain legendaris tenis meja</a></p>
+        </article>
+        
+        <aside class="sidebar" id="sidebar2">
+            <h3>Peralatan Tenis Meja</h3>
+            <ul>
+                <li>Meja: 2.74m x 1.525m x 0.76m</li>
+                <li>Net: tinggi 15.25cm</li>
+                <li>Bola: diameter 40mm, berat 2.7g</li>
+                <li>Bet: biasanya dilapisi karet</li>
+            </ul>
+            
+            <h3>Turnamen Terkenal</h3>
+            <ul>
+                <li>World Table Tennis Championships</li>
+                <li>Table Tennis World Cup</li>
+                <li>Olimpiade</li>
+            </ul>
+        </aside>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Website Tenis Meja.</p>
+    </footer>
+</body>
+</html>

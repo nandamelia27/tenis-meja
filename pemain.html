@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemain Legendaris Tenis Meja</title>
+    <style>
+        /* Reset CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Variabel CSS */
+        :root {
+            --primary-color: #1d3557;
+            --secondary-color: #f1faee;
+            --accent-color: #a8dadc;
+            --dark-color: #1d3557;
+            --light-color: #f1faee;
+            --font-heading: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            --font-body: 'Arial', sans-serif;
+        }
+
+        /* Body Styles */
+        body {
+            background-color: var(--secondary-color);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-family: var(--font-heading);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--dark-color);
+            padding: 0.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+        }
+
+        nav li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+        }
+
+        /* Main Content - Using CSS Grid for players */
+        .players-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+            flex: 1;
+        }
+
+        .player-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .player-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .player-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .player-info {
+            padding: 1.5rem;
+        }
+
+        .player-info h2 {
+            color: var(--dark-color);
+            font-family: var(--font-heading);
+            margin-bottom: 0.5rem;
+        }
+
+        .player-info p {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .player-country {
+            display: flex;
+            align-items: center;
+            margin-top: 1rem;
+            color: #666;
+        }
+
+        .flag {
+            width: 24px;
+            height: 16px;
+            margin-right: 0.5rem;
+            background-size: cover;
+            border: 1px solid #ddd;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: auto;
+        }
+
+       
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .players-container {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pemain Legendaris Tenis Meja</h1>
+        <p>Para legenda yang telah mengukir sejarah dalam olahraga tenis meja</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="sejarah.html">Sejarah & Aturan</a></li>
+            <li><a href="pemain.html">Pemain Legendaris</a></li>
+        </ul>
+    </nav>
+    
+    <div class="players-container">
+        <!-- Player 1 -->
+        <div class="player-card">
+            <img src="jan ove.jpg" alt="Jan-Ove Waldner" class="player-img">
+            <div class="player-info">
+                <h2>Jan-Ove Waldner</h2>
+                <p><strong>Julukan:</strong> The Mozart of Table Tennis</p>
+                <p><strong>Prestasi:</strong> Juara Dunia, Juara Olimpiade, Juara Eropa</p>
+                <div class="player-country">
+                    <div class="flag" style="background-image: url('https://flagcdn.com/w40/se.png');"></div>
+                    <span>Swedia</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Player 2 -->
+        <div class="player-card">
+            <img src="Deng yaping.jpg" alt="Deng Yaping" class="player-img">
+            <div class="player-info">
+                <h2>Deng Yaping</h2>
+                <p><strong>Julukan:</strong> The Ping Pong Queen</p>
+                <p><strong>Prestasi:</strong> 4x Juara Olimpiade, 9x Juara Dunia</p>
+                <div class="player-country">
+                    <div class="flag" style="background-image: url('https://flagcdn.com/w40/cn.png');"></div>
+                    <span>Tiongkok</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Player 3 -->
+        <div class="player-card">
+            <img src="Ma Long.jpeg" alt="Ma Long" class="player-img">
+            <div class="player-info">
+                <h2>Ma Long</h2>
+                <p><strong>Julukan:</strong> The Dragon</p>
+                <p><strong>Prestasi:</strong> 5x Juara Dunia, 2x Juara Olimpiade</p>
+                <div class="player-country">
+                    <div class="flag" style="background-image: url('https://flagcdn.com/w40/cn.png');"></div>
+                    <span>Tiongkok</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Player 4 -->
+        <div class="player-card">
+            <img src="jorgen persson.jpg" alt="Jörgen Persson" class="player-img">
+            <div class="player-info">
+                <h2>Jörgen Persson</h2>
+                <p><strong>Julukan:</strong> The Evergreen</p>
+                <p><strong>Prestasi:</strong> Juara Dunia, 4x Juara Eropa</p>
+                <div class="player-country">
+                    <div class="flag" style="background-image: url('https://flagcdn.com/w40/se.png');"></div>
+                    <span>Swedia</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Player 5 -->
+        <div class="player-card">
+            <img src="wang haooo.jpg" alt="Wang Hao" class="player-img">
+            <div class="player-info">
+                <h2>Wang Hao</h2>
+                <p><strong>Julukan:</strong> The Genius</p>
+                <p><strong>Prestasi:</strong> 3x Juara Dunia, 3x Medali Olimpiade</p>
+                <div class="player-country">
+                    <div class="flag" style="background-image: url('https://flagcdn.com/w40/cn.png');"></div>
+                    <span>Tiongkok</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Player 6 -->
+        <div class="player-card">
+            <img src="zhang jike.png" alt="Zhang Jike" class="player-img">
+            <div class="player-info">
+                <h2>Zhang Jike</h2>
+                <p><strong>Julukan:</strong> The Grand Slam Champion</p>
+                <p><strong>Prestasi:</strong> Grand Slam (Juara Olimpiade, Dunia, dan Piala Dunia)</p>
+                <div class="player-country">
+                    <div class="flag" style="background-image: url('https://flagcdn.com/w40/cn.png');"></div>
+                    <span>Tiongkok</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+   
+    
+    <footer>
+        <p>&copy; 2025 Website Tenis Meja.</p>
+    </footer>
+</body>
+</html>
